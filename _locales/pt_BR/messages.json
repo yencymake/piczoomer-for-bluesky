@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "PicZoomer - Zoom de imagens para Bluesky"
+  },
+  "extDescription": {
+    "message": "Amplie e mova imagens no lightbox do Bluesky usando a roda do mouse, trackpad, arrasto e atalhos de teclado."
+  },
+  "popupSubtitle": {
+    "message": "Ativo no visor de imagens do bsky.app"
+  },
+  "controlsTitle": {
+    "message": "Controles"
+  },
+  "controlWheelLabel": {
+    "message": "Roda / Trackpad"
+  },
+  "controlWheelDesc": {
+    "message": "Aplicar zoom no ponteiro"
+  },
+  "controlDragLabel": {
+    "message": "Arrastar"
+  },
+  "controlDragDesc": {
+    "message": "Mover a imagem ampliada"
+  },
+  "controlDoubleClickLabel": {
+    "message": "Clique duplo"
+  },
+  "controlDoubleClickDesc": {
+    "message": "Redefinir zoom e posição"
+  },
+  "controlKeysLabel": {
+    "message": "+ / - / 0 / R"
+  },
+  "controlKeysDesc": {
+    "message": "Aumentar, diminuir ou redefinir"
+  },
+  "privacyBadge": {
+    "message": "Executa apenas localmente em bsky.app. Sem permissões e sem coleta de dados."
+  },
+  "openBluesky": {
+    "message": "Abrir Bluesky"
+  },
+  "supportLink": {
+    "message": "Feedback e ajuda"
+  }
+}

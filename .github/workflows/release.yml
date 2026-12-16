@@ -22,16 +22,11 @@ jobs:
       - name: Write release notes
         shell: bash
         run: |
-          cat > release-notes.md <<'EOF'
-          PicZoomer v1.0.0 initial public release.
-
-          Highlights:
-          - Adds mouse-wheel zooming for images opened in the Bluesky web lightbox.
-          - Adds drag-to-pan controls for magnified images.
-          - Double-click resets the image scale and position.
+          cat > release-notes.md <<EOF
+          PicZoomer ${GITHUB_REF_NAME} release.
 
           Install:
-          1. Download piczoomer-v1.0.0.zip from this release.
+          1. Download piczoomer-${GITHUB_REF_NAME}.zip from this release.
           2. Unzip it locally.
           3. Open chrome://extensions/, enable Developer mode, and load the unzipped folder.
 

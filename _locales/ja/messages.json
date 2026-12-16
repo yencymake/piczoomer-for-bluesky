@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "PicZoomer - Bluesky 画像ズーム"
+  },
+  "extDescription": {
+    "message": "Blueskyのライトボックス画像をマウスホイール・トラックパッド・ドラッグ・ショートカットで拡大縮小＆移動できます。"
+  },
+  "popupSubtitle": {
+    "message": "bsky.app の画像ライトボックスで動作"
+  },
+  "controlsTitle": {
+    "message": "操作方法"
+  },
+  "controlWheelLabel": {
+    "message": "ホイール / トラックパッド"
+  },
+  "controlWheelDesc": {
+    "message": "カーソル位置を中心に拡大・縮小"
+  },
+  "controlDragLabel": {
+    "message": "ドラッグ"
+  },
+  "controlDragDesc": {
+    "message": "拡大した画像を移動"
+  },
+  "controlDoubleClickLabel": {
+    "message": "ダブルクリック"
+  },
+  "controlDoubleClickDesc": {
+    "message": "倍率と位置をリセット"
+  },
+  "controlKeysLabel": {
+    "message": "+ / - / 0 / R"
+  },
+  "controlKeysDesc": {
+    "message": "拡大・縮小・リセット"
+  },
+  "privacyBadge": {
+    "message": "bsky.app 上でのみローカル動作。権限不要・データ収集なし。"
+  },
+  "openBluesky": {
+    "message": "Bluesky を開く"
+  },
+  "supportLink": {
+    "message": "フィードバック・ヘルプ"
+  }
+}

@@ -1,6 +1,6 @@
 # PicZoomer - Image Zoom for Bluesky
 
-PicZoomer adds mouse-wheel zooming and drag-to-pan controls to images opened in the [Bluesky](https://bsky.app/) web lightbox.
+PicZoomer adds smooth mouse-wheel and trackpad zooming, drag-to-pan controls, keyboard shortcuts, and a live zoom indicator to images opened in the [Bluesky](https://bsky.app/) web lightbox.
 
 ![PicZoomer preview](store-assets/final/promotional/marquee-1400x560.png)
 
@@ -8,9 +8,12 @@ PicZoomer adds mouse-wheel zooming and drag-to-pan controls to images opened in 
 
 ## Features
 
-- Scroll the mouse wheel to zoom around the pointer.
-- Drag the image to explore magnified details.
-- Double-click the image to reset its scale and position.
+- Scroll the mouse wheel or use trackpad gestures to smoothly zoom around the pointer.
+- Drag the image to explore magnified details without accidentally dismissing the lightbox.
+- Double-click the image or press `0` / `R` to reset its scale and position.
+- Press `+` / `-` to zoom in or out, with a subtle auto-fading zoom percentage HUD.
+- Click the toolbar icon for quick control instructions and links.
+- Localized in 8 languages covering major Bluesky communities (`en`, `ja`, `de`, `es`, `pt_BR`, `fr`, `ko`, `zh_CN`).
 
 ## Install
 
@@ -20,7 +23,7 @@ PicZoomer adds mouse-wheel zooming and drag-to-pan controls to images opened in 
 
 Install PicZoomer from the [Chrome Web Store](https://chromewebstore.google.com/detail/ihcfdjhdfhifgjkjiiicimdhgoghhbpp).
 
-Install note: PicZoomer is published on the Chrome Web Store, but Chrome Enhanced Safe Browsing may still show an extra warning while this new publisher builds a trust record. PicZoomer runs only on `https://bsky.app/*`, requests no Chrome extension API permissions, and does not collect or transmit data.
+Install note: PicZoomer is published on the Chrome Web Store, but Chrome Enhanced Safe Browsing may still show an extra warning while this publisher builds a trust record. PicZoomer runs only on `https://bsky.app/*`, requests no Chrome extension API permissions, and does not collect or transmit data.
 
 ### Developer Mode
 
@@ -55,7 +58,7 @@ npx playwright install chromium
 npm test
 ```
 
-The tests run against a local lightbox fixture, so they do not require a Bluesky account, network access, or a proxy.
+The tests run against local HTML fixtures, so they do not require a Bluesky account, network access, or a proxy.
 
 ## Package
 
@@ -63,13 +66,13 @@ The tests run against a local lightbox fixture, so they do not require a Bluesky
 npm run package
 ```
 
-The script validates the Manifest and release files, then creates:
+The script validates the Manifest, zero-permission policy, locale files, and release assets, then creates:
 
 ```text
-release/piczoomer-v1.0.0.zip
+release/piczoomer-v1.1.0.zip
 ```
 
-The release package contains only the runtime files required by the extension: Manifest, content script, and standard icon sizes.
+The release package contains only the runtime files required by the extension: Manifest, content script, popup files, `_locales` translations, and standard icon sizes.
 
 Raw Chrome Web Store listing source assets are kept out of the public repository.
 

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "PicZoomer - Zoom d'image pour Bluesky"
+  },
+  "extDescription": {
+    "message": "Zoomez et déplacez les images dans la visionneuse Bluesky à la molette, au trackpad, par glisser ou au clavier."
+  },
+  "popupSubtitle": {
+    "message": "Actif dans la visionneuse d'images sur bsky.app"
+  },
+  "controlsTitle": {
+    "message": "Commandes"
+  },
+  "controlWheelLabel": {
+    "message": "Molette / Trackpad"
+  },
+  "controlWheelDesc": {
+    "message": "Zoomer autour du curseur"
+  },
+  "controlDragLabel": {
+    "message": "Glisser"
+  },
+  "controlDragDesc": {
+    "message": "Déplacer l'image agrandie"
+  },
+  "controlDoubleClickLabel": {
+    "message": "Double-clic"
+  },
+  "controlDoubleClickDesc": {
+    "message": "Réinitialiser le zoom et la position"
+  },
+  "controlKeysLabel": {
+    "message": "+ / - / 0 / R"
+  },
+  "controlKeysDesc": {
+    "message": "Zoomer, dézoomer ou réinitialiser"
+  },
+  "privacyBadge": {
+    "message": "Fonctionne uniquement en local sur bsky.app. Aucune autorisation ni collecte de données."
+  },
+  "openBluesky": {
+    "message": "Ouvrir Bluesky"
+  },
+  "supportLink": {
+    "message": "Avis et aide"
+  }
+}

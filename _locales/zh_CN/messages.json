@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "PicZoomer - Bluesky 图片缩放"
+  },
+  "extDescription": {
+    "message": "在 Bluesky 图片灯箱中通过鼠标滚轮、触控板、拖拽和快捷键平滑缩放与平移查看图片。"
+  },
+  "popupSubtitle": {
+    "message": "在 bsky.app 图片灯箱中自动生效"
+  },
+  "controlsTitle": {
+    "message": "操作说明"
+  },
+  "controlWheelLabel": {
+    "message": "滚轮 / 触控板"
+  },
+  "controlWheelDesc": {
+    "message": "以指针位置为中心缩放"
+  },
+  "controlDragLabel": {
+    "message": "拖拽"
+  },
+  "controlDragDesc": {
+    "message": "平移浏览放大细节"
+  },
+  "controlDoubleClickLabel": {
+    "message": "双击"
+  },
+  "controlDoubleClickDesc": {
+    "message": "重置缩放比例和位置"
+  },
+  "controlKeysLabel": {
+    "message": "+ / - / 0 / R"
+  },
+  "controlKeysDesc": {
+    "message": "放大、缩小或重置"
+  },
+  "privacyBadge": {
+    "message": "仅在 bsky.app 本地运行，零权限、不收集任何数据。"
+  },
+  "openBluesky": {
+    "message": "打开 Bluesky"
+  },
+  "supportLink": {
+    "message": "反馈与帮助"
+  }
+}

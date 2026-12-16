@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "PicZoomer - Image Zoom for Bluesky"
+  },
+  "extDescription": {
+    "message": "Zoom and pan images in Bluesky's lightbox with mouse wheel, trackpad, drag, and keyboard shortcuts."
+  },
+  "popupSubtitle": {
+    "message": "Active on bsky.app image lightbox"
+  },
+  "controlsTitle": {
+    "message": "Controls"
+  },
+  "controlWheelLabel": {
+    "message": "Wheel / Trackpad"
+  },
+  "controlWheelDesc": {
+    "message": "Zoom around the pointer"
+  },
+  "controlDragLabel": {
+    "message": "Drag"
+  },
+  "controlDragDesc": {
+    "message": "Pan across the image"
+  },
+  "controlDoubleClickLabel": {
+    "message": "Double-click"
+  },
+  "controlDoubleClickDesc": {
+    "message": "Reset zoom and position"
+  },
+  "controlKeysLabel": {
+    "message": "+ / - / 0 / R"
+  },
+  "controlKeysDesc": {
+    "message": "Zoom in, zoom out, or reset"
+  },
+  "privacyBadge": {
+    "message": "Runs locally on bsky.app only. Zero permissions and no data collection."
+  },
+  "openBluesky": {
+    "message": "Open Bluesky"
+  },
+  "supportLink": {
+    "message": "Feedback & Help"
+  }
+}

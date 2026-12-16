@@ -1,5 +1,9 @@
 // @ts-check
-const { defineConfig } = require('@playwright/test');
+const fs = require('fs');
+const { defineConfig, chromium } = require('@playwright/test');
+
+const hasBundledChromium = fs.existsSync(chromium.executablePath());
+const browserChannel = process.env.PLAYWRIGHT_CHANNEL || (hasBundledChromium ? undefined : 'chrome');
 
 module.exports = defineConfig({
     testDir: './tests',
@@ -16,9 +20,7 @@ module.exports = defineConfig({
         headless: true,
         viewport: { width: 1280, height: 720 },
         bypassCSP: true,
-        // Set PLAYWRIGHT_PROXY=http://host:port if you need a proxy.
-        // Default to local proxy at 127.0.0.1:10808 when not specified.
-        proxy: { server: process.env.PLAYWRIGHT_PROXY || 'http://127.0.0.1:10808' },
+        ...(process.env.PLAYWRIGHT_PROXY ? { proxy: { server: process.env.PLAYWRIGHT_PROXY } } : {}),
         userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36',
         launchOptions: {
             args: [
@@ -32,7 +34,10 @@ module.exports = defineConfig({
     projects: [
         {
             name: 'chromium',
-            use: { browserName: 'chromium' }
+            use: {
+                browserName: 'chromium',
+                ...(browserChannel ? { channel: browserChannel } : {})
+            }
         }
     ]
 });

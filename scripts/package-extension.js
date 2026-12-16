@@ -14,13 +14,92 @@ if (!/^\d+\.\d+\.\d+(?:\.\d+)?$/.test(manifest.version)) {
     throw new Error(`Invalid Chrome extension version: ${manifest.version}`);
 }
 
+if (!Array.isArray(manifest.permissions) || manifest.permissions.length !== 0) {
+    throw new Error('Extension must keep zero Chrome API permissions (permissions: []).');
+}
+
+if (typeof manifest.default_locale !== 'string' || !manifest.default_locale.trim()) {
+    throw new Error('manifest.default_locale must be defined.');
+}
+
+const REQUIRED_LOCALE_KEYS = [
+    'extName',
+    'extDescription',
+    'popupSubtitle',
+    'controlsTitle',
+    'controlWheelLabel',
+    'controlWheelDesc',
+    'controlDragLabel',
+    'controlDragDesc',
+    'controlDoubleClickLabel',
+    'controlDoubleClickDesc',
+    'controlKeysLabel',
+    'controlKeysDesc',
+    'privacyBadge',
+    'openBluesky',
+    'supportLink',
+];
+
+const localesDir = path.join(repoRoot, '_locales');
+if (!fs.statSync(localesDir, { throwIfNoEntry: false })?.isDirectory()) {
+    throw new Error('Missing _locales directory.');
+}
+
+const localeFiles = [];
+const localeEntries = fs.readdirSync(localesDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .sort((a, b) => a.name.localeCompare(b.name));
+
+if (localeEntries.length === 0) {
+    throw new Error('No locales found in _locales directory.');
+}
+
+const defaultLocaleMessagesPath = path.join(localesDir, manifest.default_locale, 'messages.json');
+if (!fs.statSync(defaultLocaleMessagesPath, { throwIfNoEntry: false })?.isFile()) {
+    throw new Error(`Missing default locale file: _locales/${manifest.default_locale}/messages.json`);
+}
+
+for (const entry of localeEntries) {
+    const relativeLocalePath = `_locales/${entry.name}/messages.json`;
+    const fullLocalePath = path.join(repoRoot, relativeLocalePath);
+    if (!fs.statSync(fullLocalePath, { throwIfNoEntry: false })?.isFile()) {
+        throw new Error(`Missing locale messages file: ${relativeLocalePath}`);
+    }
+
+    const messages = JSON.parse(fs.readFileSync(fullLocalePath, 'utf8'));
+    if (!messages || typeof messages !== 'object' || Array.isArray(messages)) {
+        throw new Error(`Invalid JSON object in ${relativeLocalePath}`);
+    }
+
+    for (const key of REQUIRED_LOCALE_KEYS) {
+        const value = messages[key]?.message;
+        if (typeof value !== 'string' || value.trim().length === 0) {
+            throw new Error(`Missing or empty message "${key}" in ${relativeLocalePath}`);
+        }
+    }
+
+    if (messages.extName.message.length > 75) {
+        throw new Error(`extName exceeds 75 chars in ${relativeLocalePath} (${messages.extName.message.length})`);
+    }
+
+    if (messages.extDescription.message.length > 132) {
+        throw new Error(`extDescription exceeds 132 chars in ${relativeLocalePath} (${messages.extDescription.message.length})`);
+    }
+
+    localeFiles.push(relativeLocalePath);
+}
+
 const packageFiles = [
     'manifest.json',
     'content.js',
+    'popup.html',
+    'popup.css',
+    'popup.js',
     'icons/icon16.png',
     'icons/icon32.png',
     'icons/icon48.png',
     'icons/icon128.png',
+    ...localeFiles,
 ];
 
 for (const relativePath of packageFiles) {
