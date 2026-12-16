@@ -1,5 +1,4 @@
 const path = require('path');
-const { pathToFileURL } = require('url');
 const { test, expect } = require('@playwright/test');
 
 const LIGHTBOX_IMAGE_SELECTOR = '[data-testid="lightbox-image"]';
@@ -518,51 +517,5 @@ test.describe('PicZoomer local fixture', () => {
             const el = document.getElementById('img-1');
             return el?.style.transform === 'translate(0px, 0px) scale(1)';
         });
-    });
-
-    test('renders popup cleanly and applies chrome.i18n localization', async ({ page }) => {
-        const errors = [];
-        page.on('pageerror', (err) => errors.push(err.message));
-        page.on('console', (msg) => {
-            if (msg.type() === 'error') {
-                errors.push(msg.text());
-            }
-        });
-
-        await page.addInitScript(() => {
-            const mockMessages = {
-                extName: 'PicZoomer - Bluesky 画像ズーム',
-                popupSubtitle: 'bsky.app の画像ライトボックスで動作',
-                controlsTitle: '操作方法',
-                controlWheelLabel: 'ホイール / トラックパッド',
-                controlWheelDesc: 'カーソル位置を中心に拡大・縮小',
-                controlDragLabel: 'ドラッグ',
-                controlDragDesc: '拡大した画像を移動',
-                controlDoubleClickLabel: 'ダブルクリック',
-                controlDoubleClickDesc: '倍率と位置をリセット',
-                controlKeysLabel: '+ / - / 0 / R',
-                controlKeysDesc: '拡大・縮小・リセット',
-                privacyBadge: 'bsky.app 上でのみローカル動作。権限不要・データ収集なし。',
-                openBluesky: 'Bluesky を開く',
-                supportLink: 'フィードバック・ヘルプ',
-            };
-            window.chrome = {
-                i18n: {
-                    getUILanguage: () => 'ja',
-                    getMessage: (key) => mockMessages[key] || '',
-                },
-            };
-        });
-
-        const popupUrl = pathToFileURL(path.resolve(__dirname, '..', 'popup.html')).href;
-        await page.goto(popupUrl);
-
-        await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
-        await expect(page.locator('.subtitle')).toHaveText('bsky.app の画像ライトボックスで動作');
-        await expect(page.locator('#controls-heading')).toHaveText('操作方法');
-        await expect(page.locator('.privacy-card')).toHaveText('bsky.app 上でのみローカル動作。権限不要・データ収集なし。');
-        await expect(page.locator('a[href="https://bsky.app"]')).toHaveText('Bluesky を開く');
-        await expect(page.locator('.control-item')).toHaveCount(4);
-        expect(errors).toEqual([]);
     });
 });

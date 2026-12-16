@@ -25,19 +25,6 @@ if (typeof manifest.default_locale !== 'string' || !manifest.default_locale.trim
 const REQUIRED_LOCALE_KEYS = [
     'extName',
     'extDescription',
-    'popupSubtitle',
-    'controlsTitle',
-    'controlWheelLabel',
-    'controlWheelDesc',
-    'controlDragLabel',
-    'controlDragDesc',
-    'controlDoubleClickLabel',
-    'controlDoubleClickDesc',
-    'controlKeysLabel',
-    'controlKeysDesc',
-    'privacyBadge',
-    'openBluesky',
-    'supportLink',
 ];
 
 const localesDir = path.join(repoRoot, '_locales');
@@ -92,9 +79,6 @@ for (const entry of localeEntries) {
 const packageFiles = [
     'manifest.json',
     'content.js',
-    'popup.html',
-    'popup.css',
-    'popup.js',
     'icons/icon16.png',
     'icons/icon32.png',
     'icons/icon48.png',

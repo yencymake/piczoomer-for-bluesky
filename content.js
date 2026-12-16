@@ -78,7 +78,7 @@ function ensureCursorStyle() {
     #${ZOOM_HUD_ID} {
       position: fixed;
       left: 50%;
-      bottom: 24px;
+      top: 20px;
       transform: translateX(-50%);
       z-index: 2147483647;
       padding: 5px 12px;

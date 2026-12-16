@@ -4,44 +4,5 @@
   },
   "extDescription": {
     "message": "Bilder in der Bluesky-Lightbox per Mausrad, Trackpad, Ziehen und Tastenkürzeln zoomen und verschieben."
-  },
-  "popupSubtitle": {
-    "message": "Aktiv in der Bild-Lightbox auf bsky.app"
-  },
-  "controlsTitle": {
-    "message": "Steuerung"
-  },
-  "controlWheelLabel": {
-    "message": "Mausrad / Trackpad"
-  },
-  "controlWheelDesc": {
-    "message": "Um den Mauszeiger zoomen"
-  },
-  "controlDragLabel": {
-    "message": "Ziehen"
-  },
-  "controlDragDesc": {
-    "message": "Vergrößertes Bild verschieben"
-  },
-  "controlDoubleClickLabel": {
-    "message": "Doppelklick"
-  },
-  "controlDoubleClickDesc": {
-    "message": "Zoom und Position zurücksetzen"
-  },
-  "controlKeysLabel": {
-    "message": "+ / - / 0 / R"
-  },
-  "controlKeysDesc": {
-    "message": "Vergrößern, verkleinern oder zurücksetzen"
-  },
-  "privacyBadge": {
-    "message": "Läuft nur lokal auf bsky.app. Keine Berechtigungen, keine Datenerfassung."
-  },
-  "openBluesky": {
-    "message": "Bluesky öffnen"
-  },
-  "supportLink": {
-    "message": "Feedback & Hilfe"
   }
 }

@@ -4,44 +4,5 @@
   },
   "extDescription": {
     "message": "Amplía y mueve imágenes en el visor de Bluesky con la rueda del ratón, trackpad, arrastre y atajos de teclado."
-  },
-  "popupSubtitle": {
-    "message": "Activo en el visor de imágenes de bsky.app"
-  },
-  "controlsTitle": {
-    "message": "Controles"
-  },
-  "controlWheelLabel": {
-    "message": "Rueda / Trackpad"
-  },
-  "controlWheelDesc": {
-    "message": "Zoom centrado en el cursor"
-  },
-  "controlDragLabel": {
-    "message": "Arrastrar"
-  },
-  "controlDragDesc": {
-    "message": "Desplazar la imagen ampliada"
-  },
-  "controlDoubleClickLabel": {
-    "message": "Doble clic"
-  },
-  "controlDoubleClickDesc": {
-    "message": "Restablecer zoom y posición"
-  },
-  "controlKeysLabel": {
-    "message": "+ / - / 0 / R"
-  },
-  "controlKeysDesc": {
-    "message": "Acercar, alejar o restablecer"
-  },
-  "privacyBadge": {
-    "message": "Funciona solo localmente en bsky.app. Sin permisos ni recopilación de datos."
-  },
-  "openBluesky": {
-    "message": "Abrir Bluesky"
-  },
-  "supportLink": {
-    "message": "Comentarios y ayuda"
   }
 }

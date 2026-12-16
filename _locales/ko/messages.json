@@ -4,44 +4,5 @@
   },
   "extDescription": {
     "message": "Bluesky 이미지 뷰어에서 마우스 휠, 트랙패드, 드래그 및 단축키로 이미지를 확대·축소하고 이동하세요."
-  },
-  "popupSubtitle": {
-    "message": "bsky.app 이미지 뷰어에서 자동 작동"
-  },
-  "controlsTitle": {
-    "message": "조작 방법"
-  },
-  "controlWheelLabel": {
-    "message": "휠 / 트랙패드"
-  },
-  "controlWheelDesc": {
-    "message": "커서 위치 기준으로 확대/축소"
-  },
-  "controlDragLabel": {
-    "message": "드래그"
-  },
-  "controlDragDesc": {
-    "message": "확대한 이미지 이동"
-  },
-  "controlDoubleClickLabel": {
-    "message": "더블 클릭"
-  },
-  "controlDoubleClickDesc": {
-    "message": "배율 및 위치 초기화"
-  },
-  "controlKeysLabel": {
-    "message": "+ / - / 0 / R"
-  },
-  "controlKeysDesc": {
-    "message": "확대, 축소 또는 초기화"
-  },
-  "privacyBadge": {
-    "message": "bsky.app에서만 로컬로 실행됩니다. 권한 요청 및 데이터 수집 없음."
-  },
-  "openBluesky": {
-    "message": "Bluesky 열기"
-  },
-  "supportLink": {
-    "message": "피드백 및 도움말"
   }
 }

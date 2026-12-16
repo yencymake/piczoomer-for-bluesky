@@ -1,11 +1,11 @@
 {
     "name": "piczoomer-for-bluesky",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "private": true,
     "description": "Development and release tooling for the PicZoomer Chrome extension",
     "license": "MIT",
     "scripts": {
-        "start": "node --check content.js && node --check popup.js && node --check scripts/package-extension.js",
+        "start": "node --check content.js && node --check scripts/package-extension.js",
         "check": "npm test",
         "verify": "npm start && npm run check && npm run package",
         "test": "playwright test",

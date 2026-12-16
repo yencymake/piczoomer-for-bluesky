@@ -12,7 +12,6 @@ PicZoomer adds smooth mouse-wheel and trackpad zooming, drag-to-pan controls, ke
 - Drag the image to explore magnified details without accidentally dismissing the lightbox.
 - Double-click the image or press `0` / `R` to reset its scale and position.
 - Press `+` / `-` to zoom in or out, with a subtle auto-fading zoom percentage HUD.
-- Click the toolbar icon for quick control instructions and links.
 - Localized in 8 languages covering major Bluesky communities (`en`, `ja`, `de`, `es`, `pt_BR`, `fr`, `ko`, `zh_CN`).
 
 ## Install
@@ -69,10 +68,10 @@ npm run package
 The script validates the Manifest, zero-permission policy, locale files, and release assets, then creates:
 
 ```text
-release/piczoomer-v1.1.0.zip
+release/piczoomer-v1.1.1.zip
 ```
 
-The release package contains only the runtime files required by the extension: Manifest, content script, popup files, `_locales` translations, and standard icon sizes.
+The release package contains only the runtime files required by the extension: Manifest, content script, `_locales` translations, and standard icon sizes.
 
 Raw Chrome Web Store listing source assets are kept out of the public repository.
 
